@@ -1,0 +1,154 @@
+/* ==================== style.css (shared across all pages) ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background: #f9fafc;
+  color: #111827;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* navigation */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 5%;
+  background: white;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.03);
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 650;
+  color: #1e3a8a;
+  letter-spacing: -0.3px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #2d3a5e;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-menu a:hover {
+  color: #2563eb;
+}
+
+.btn-outline {
+  background: #eef2ff;
+  padding: 0.5rem 1.4rem;
+  border-radius: 40px;
+  color: #1e3a8a !important;
+  font-weight: 600;
+}
+
+.btn-outline:hover {
+  background: #dbeafe;
+}
+
+/* footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-top: 1px solid #e2e8f0;
+  margin-top: auto;
+  color: #64748b;
+}
+
+/* reusable button */
+.btn-primary {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 0.8rem 2.2rem;
+  border-radius: 60px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 6px 14px rgba(37,99,235,0.3);
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* homepage specific */
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: linear-gradient(145deg, #ffffff, #f1f5f9);
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  max-width: 800px;
+  margin: 0 auto 1.2rem;
+  color: #0b1e42;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  color: #334155;
+  margin-bottom: 2.8rem;
+}
+
+.features {
+  padding: 4rem 5%;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2.4rem;
+  margin-bottom: 3rem;
+}
+
+.feature-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: white;
+  border-radius: 28px;
+  padding: 2rem 1.8rem;
+  flex: 1 1 240px;
+  max-width: 300px;
+  box-shadow: 0 12px 24px -12px rgba(0,0,0,0.06);
+}
+
+.feature-card .icon {
+  font-size: 2.8rem;
+  display: block;
+  margin-bottom: 0.8rem;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}

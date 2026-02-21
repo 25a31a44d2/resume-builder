@@ -1,0 +1,52 @@
+<!-- ==================== register.html ==================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register · BuildMyResume</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">📄 BuildMyResume</div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="templates.html">Templates</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" class="btn-outline">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="auth-container">
+    <div class="auth-box">
+      <h2>Create account</h2>
+      <p class="auth-redirect">Already have an account? <a href="login.html">Log in</a></p>
+
+      <form>
+        <label for="reg-name">Full name</label>
+        <input type="text" id="reg-name" placeholder="Taylor Chen">
+
+        <label for="reg-email">Email</label>
+        <input type="email" id="reg-email" placeholder="taylor@example.com">
+
+        <label for="reg-pass">Password</label>
+        <input type="password" id="reg-pass" placeholder="at least 8 characters">
+
+        <button type="submit" class="btn-primary btn-full">Sign up</button>
+      </form>
+
+      <p class="terms">By signing up you agree to our <a href="#">Terms</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 BuildMyResume. All rights reserved.</p>
+  </footer>
+</body>
+</html>
